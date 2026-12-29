@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة nvidia_resiliency_ext للغة APL
 
 مكتبة nvidia_resiliency_ext للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `nvidia_resiliency_ext`.
